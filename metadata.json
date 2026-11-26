@@ -1,0 +1,6 @@
+{
+  "name": "Freelancer Portfolio Studio",
+  "description": "An editorial freelancer portfolio showcasing profile details, selected projects, career achievements, photography gallery, and live portfolio customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
